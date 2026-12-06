@@ -1,6 +1,6 @@
 # Playtime Audio
 
-Website previews for Playtime Audio, Kid Jake's recording, mixing, beats and acoustics business.
+Website previews for Playtime Audio, Kid Jake's recording, mixing, beats and plugins business.
 
 | Version | Template | File |
 |---|---|---|
@@ -15,7 +15,6 @@ Website previews for Playtime Audio, Kid Jake's recording, mixing, beats and aco
 - Beat store with three licenses: MP3 lease $50, WAV lease with stems $100, exclusive $500
 - Plugins: Vox Candy, KRANK Box, Play Box Drums, Crate Digger (coming soon, "Notify me")
 - Sample packs (coming soon)
-- Acoustic treatment: measure, map, design and build, calibrate (by quote)
 - About, FAQ and one request form for everything
 
 ## How the request form works

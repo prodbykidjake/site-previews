@@ -10,12 +10,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Playtime Audio | Kid Jake: sessions, mixing, beats and acoustics</title>
-<meta name="description" content="Playtime Audio: Kid Jake's remote and in-person recording sessions, mixing and mastering, beats, plugins, sample packs and acoustic treatment.">
+<title>Playtime Audio | Kid Jake: sessions, mixing, beats and plugins</title>
+<meta name="description" content="Playtime Audio: Kid Jake's remote and in-person recording sessions, mixing and mastering, beats, plugins and sample packs.">
 <meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Playtime Audio">
-<meta property="og:description" content="Playtime Audio: Kid Jake's remote and in-person recording sessions, mixing and mastering, beats, plugins, sample packs and acoustic treatment.">
+<meta property="og:description" content="Playtime Audio: Kid Jake's remote and in-person recording sessions, mixing and mastering, beats, plugins and sample packs.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'16'%20fill%3D'%230d0c11'%2F%3E%3Cpath%20d%3D'M24%2018L46%2032L24%2046Z'%20fill%3D'%233a5cff'%2F%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -719,7 +719,7 @@ html { overflow-x: clip; }
 #work .case__book { justify-self: start; margin-top: 4px; }
 #work .case__tag { color: var(--color-2); }
 .jk-journal-lead { max-width: 34rem; margin-top: 18px; color: var(--color-6); }
-#journal .story .m-link { margin-top: 6px; }
+#journal .story .jk-notify { justify-self: start; margin-top: 8px; }
 
 /* custom dark sections in the template's style */
 .jk-sec { position: relative; display: grid; gap: clamp(32px, 5vw, 64px); padding: var(--space-2) var(--space-1); background: var(--color-1); color: var(--color-2); border-top: 1px solid color-mix(in srgb, var(--color-2) 10%, transparent); }
@@ -791,8 +791,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <li><a class="m-link-2" href="#capabilities">Services</a></li>
       <li><a class="m-link-2" href="#remote">Remote</a></li>
       <li><a class="m-link-2" href="#work">Beats</a></li>
-      <li><a class="m-link-2" href="#again">Plugins</a></li>
-      <li><a class="m-link-2" href="#journal">Acoustics</a></li>
+      <li><a class="m-link-2" href="#journal">Plugins</a></li>
       <li><a class="m-link-2" href="#studio">About</a></li>
     </ul>
   </nav>
@@ -804,8 +803,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <li><a href="#capabilities">Services<span class="m-dot" aria-hidden="true"></span></a></li>
       <li><a href="#remote">Remote<span class="m-dot" aria-hidden="true"></span></a></li>
       <li><a href="#work">Beats<span class="m-dot" aria-hidden="true"></span></a></li>
-      <li><a href="#again">Plugins<span class="m-dot" aria-hidden="true"></span></a></li>
-      <li><a href="#journal">Acoustics<span class="m-dot" aria-hidden="true"></span></a></li>
+      <li><a href="#journal">Plugins<span class="m-dot" aria-hidden="true"></span></a></li>
       <li><a href="#studio">About<span class="m-dot" aria-hidden="true"></span></a></li>
       <li><a href="#contact">Book<span class="m-dot" aria-hidden="true"></span></a></li>
     </ul>
@@ -816,7 +814,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <!-- hero: "Playtime" with a giant round picture as its full stop (animation: scene:hero) -->
 <section id="hero" data-8b-section="hero" aria-labelledby="hero-title">
   <div class="hero__intro">
-    <p class="m-text-5 hero__lead">Recording, mixing and mastering with Kid Jake, remote or in Los Angeles. Plus beats, plugins, sample packs and acoustic treatment that's measured, not guessed.</p>
+    <p class="m-text-5 hero__lead">Recording, mixing and mastering with Kid Jake, remote or in Los Angeles. Plus beats, plugins and sample packs.</p>
     <a class="m-link hero__link" href="#capabilities"><span class="m-link__label">See what I do</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
   </div>
   <h1 class="m-text-2 hero__title" id="hero-title" style="--len:8"><span class="sr-only">Playtime Audio</span><span class="hero__word" aria-hidden="true"><span class="hero__mask"><span class="hero__glyphs">Playtime</span></span></span><span class="hero__period" aria-hidden="true"><span class="hero__stage"><span class="hero__orbit"><span class="hero__moon"></span></span><span class="hero__aperture"><img class="hero__img" src="photos/studio.svg" width="1000" height="1000" alt="" fetchpriority="high"><span class="hero__tint"></span></span></span></span></h1>
@@ -826,14 +824,14 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <section id="statement" data-8b-section="statement" aria-labelledby="statement-title">
   <h2 class="m-text-3 statement__title" id="statement-title"><span class="statement__line">Same audio, both</span><span class="statement__line">ends of the call<span class="m-dot statement__dot" aria-hidden="true"></span></span></h2>
   <div class="statement__body">
-    <p class="m-text-5 statement__lead" data-8b-motion="ink" data-8b-split="words">Playtime Audio is where I record, mix and master, make beats and build tools for other producers. Work with me from anywhere over Muse Sessions, in person in LA, or have your room measured and treated so you can trust what you hear.</p>
+    <p class="m-text-5 statement__lead" data-8b-motion="ink" data-8b-split="words">Playtime Audio is where I record, mix and master, make beats and build tools for other producers. Work with me from anywhere over Muse Sessions or in person in LA, license a beat, or pick up the tools I use.</p>
     <nav class="statement__index" aria-label="On this page" data-8b-motion="arrive" data-8b-enter="85%">
       <ul data-8b-items=":scope > li">
         <li><a class="m-link" href="#capabilities"><span class="m-link__label">Services and prices</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
         <li><a class="m-link" href="#remote"><span class="m-link__label">How remote sessions work</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
         <li><a class="m-link" href="#work"><span class="m-link__label">Beats and licenses</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
-        <li><a class="m-link" href="#again"><span class="m-link__label">Plugins and sample packs</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
-        <li><a class="m-link" href="#journal"><span class="m-link__label">Acoustic treatment</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#journal"><span class="m-link__label">Plugins</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#again"><span class="m-link__label">Sample packs</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
         <li><a class="m-link" href="#contact"><span class="m-link__label">Book or ask</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
       </ul>
     </nav>
@@ -844,7 +842,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <section id="capabilities" data-8b-section="capabilities" aria-labelledby="capabilities-title">
   <div class="capabilities__head">
     <h2 class="m-text-3" id="capabilities-title" data-8b-motion="rise">What I do<span class="m-dot" aria-hidden="true"></span></h2>
-    <p class="m-text-5 capabilities__lead">Sessions by the hour, mixes and masters at a flat price, beats by license and rooms by quote.</p>
+    <p class="m-text-5 capabilities__lead">Sessions by the hour, mixes and masters at a flat price, and beats by license.</p>
   </div>
   <ol class="capabilities__deck" data-8b-items=":scope > .service" data-8b-fixed="5">
     <li class="service m-surface">
@@ -869,22 +867,22 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
     </li>
     <li class="service m-surface">
       <div class="service__text">
-        <h3 class="m-text-4">Mixing and mastering</h3>
-        <p class="m-text-5 service__line"><b>Mixing $100 · Mastering $75.</b> Mixing up to 15 tracks, back in 2 to 3 days, with unlimited revisions. Mastering for $75.</p>
+        <h3 class="m-text-4">Mixing</h3>
+        <p class="m-text-5 service__line"><b>$100 a song.</b> Send your stems and a reference or two. Up to 15 tracks, back in 2 to 3 days, with unlimited revisions.</p>
         <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Up to 15 tracks</li><li class="m-badge">2 to 3 days</li><li class="m-badge">Unlimited revisions</li></ul>
         <p class="service__act"><button class="m-btn" type="button" data-kind="mixing"><span class="m-btn__label">Send a mix</span></button></p>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="photos/mixing.svg" width="1000" height="1000" alt="Placeholder picture: Mixing and mastering" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="photos/mixing.svg" width="1000" height="1000" alt="Placeholder picture: Mixing" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
       <div class="service__text">
-        <h3 class="m-text-4">Acoustic treatment</h3>
-        <p class="m-text-5 service__line"><b>Ask for a quote.</b> Measured, designed and built for your room: frequency sweeps, reflection points, room modes, calculated diffusers and calibration.</p>
-        <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Frequency sweeps</li><li class="m-badge">Skyline diffusers</li><li class="m-badge">Calibration</li></ul>
-        <p class="service__act"><button class="m-btn" type="button" data-kind="acoustic"><span class="m-btn__label">Ask about your room</span></button></p>
+        <h3 class="m-text-4">Mastering</h3>
+        <p class="m-text-5 service__line"><b>$75 a song.</b> Get your song finished and ready to release. Sit in live while I work if you want to.</p>
+        <ul class="service__tags" data-8b-items=":scope > li"><li class="m-badge">Per song</li><li class="m-badge">Sit in live</li><li class="m-badge">Mix and master $175</li></ul>
+        <p class="service__act"><button class="m-btn" type="button" data-kind="mastering"><span class="m-btn__label">Send a master</span></button></p>
       </div>
-      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="photos/sweep.svg" width="1000" height="1000" alt="Placeholder picture: Acoustic treatment" loading="lazy"></div>
+      <div class="service__media" data-8b-motion="iris" data-8b-enter="86%"><img src="photos/mastering.svg" width="1000" height="1000" alt="Placeholder picture: Mastering" loading="lazy"></div>
       <span class="service__shade" aria-hidden="true"></span>
     </li>
     <li class="service m-surface">
@@ -1050,47 +1048,24 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   </div>
 </section>
 
-<!-- plugins: the four plugins in detail -->
-<section id="plugins" class="jk-sec" data-8b-section="plugins" aria-labelledby="plugins-title">
-  <h2 class="m-text-3" id="plugins-title" data-8b-motion="rise">The plugins<span class="m-dot" aria-hidden="true"></span></h2>
-  <ul class="jk-plugins">
-    <li class="jk-plugin">
-      <div class="jk-plugin__pic"><img src="photos/vox-candy.svg" width="1000" height="1000" alt="Placeholder picture: Vox Candy interface" loading="lazy"></div>
-      <div class="jk-plugin__text"><p class="m-text-6">Vocal suite for artists</p><h3 class="m-text-4">Vox Candy</h3><p class="m-text">An all-in-one vocal chain for independent artists recording themselves: a few simple knobs to sound as good as possible, with tuning built in. When it&#x27;s time to mix, the engineer opens the Advanced tab and fine-tunes everything.</p><button class="m-btn-2" type="button" data-kind="product" data-product="Vox Candy"><span class="m-btn__label">Notify me</span></button></div>
-    </li>
-    <li class="jk-plugin">
-      <div class="jk-plugin__pic"><img src="photos/krank-box.svg" width="1000" height="1000" alt="Placeholder picture: KRANK Box interface" loading="lazy"></div>
-      <div class="jk-plugin__text"><p class="m-text-6">Drum instrument</p><h3 class="m-text-4">KRANK Box</h3><p class="m-text">A drum VST packed with favourite drums, sorted into categories, with special processing knobs for each sound.</p><button class="m-btn-2" type="button" data-kind="product" data-product="KRANK Box"><span class="m-btn__label">Notify me</span></button></div>
-    </li>
-    <li class="jk-plugin">
-      <div class="jk-plugin__pic"><img src="photos/playbox.svg" width="1000" height="1000" alt="Placeholder picture: Play Box Drums interface" loading="lazy"></div>
-      <div class="jk-plugin__text"><p class="m-text-6">Drum instrument · 15 kits</p><h3 class="m-text-4">Play Box Drums</h3><p class="m-text">A full drum instrument in the spirit of the big drum libraries, built on Washington DC culture: 15 kits and a lot of flexibility.</p><button class="m-btn-2" type="button" data-kind="product" data-product="Play Box Drums"><span class="m-btn__label">Notify me</span></button></div>
-    </li>
-    <li class="jk-plugin">
-      <div class="jk-plugin__pic"><img src="photos/crate-digger.svg" width="1000" height="1000" alt="Placeholder picture: Crate Digger interface" loading="lazy"></div>
-      <div class="jk-plugin__text"><p class="m-text-6">Sampling toolkit</p><h3 class="m-text-4">Crate Digger</h3><p class="m-text">Drop in a sample and it tells you the BPM, key, scale and time signature, and can fix the time signature to the one you want. It also has a stem splitter, a chord analyser, a best-moment-to-sample finder and a drum stem separator.</p><button class="m-btn-2" type="button" data-kind="product" data-product="Crate Digger"><span class="m-btn__label">Notify me</span></button></div>
-    </li>
-  </ul>
-</section>
-
-<!-- journal (acoustic treatment): four steps beside a sticky picture frame that changes with each one (animation: scene:journal) -->
+<!-- journal (plugins): the four plugins beside a sticky picture frame that changes with each one (animation: scene:journal) -->
 <section id="journal" data-8b-section="journal" aria-labelledby="journal-title">
   <div class="journal__head">
-    <h2 class="m-text-3" id="journal-title" data-8b-motion="rise">Acoustic treatment<span class="m-dot" aria-hidden="true"></span></h2>
-    <p class="m-text-5 jk-journal-lead">Not just panels on a wall. Every room is measured first, then treated for what the measurements show.</p>
+    <h2 class="m-text-3" id="journal-title" data-8b-motion="rise">The plugins<span class="m-dot" aria-hidden="true"></span></h2>
+    <p class="m-text-5 jk-journal-lead">Tools I've built for artists and producers. They're in the works: ask to be notified and you'll hear first.</p>
   </div>
   <div class="journal__body">
     <div class="journal__frame" data-8b-items=":scope > img" data-8b-fixed="4">
-      <img class="journal__shot" src="photos/sweep.svg" width="1000" height="1000" alt="Placeholder picture: Measure" loading="lazy">
-      <img class="journal__shot" src="photos/reflections.svg" width="1000" height="1000" alt="Placeholder picture: Map" loading="lazy">
-      <img class="journal__shot" src="photos/skyline.svg" width="1000" height="1000" alt="Placeholder picture: Design and build" loading="lazy">
-      <img class="journal__shot" src="photos/calibrate.svg" width="1000" height="1000" alt="Placeholder picture: Calibrate" loading="lazy">
+      <img class="journal__shot" src="photos/vox-candy.svg" width="1000" height="1000" alt="Placeholder picture: Vox Candy interface" loading="lazy">
+      <img class="journal__shot" src="photos/krank-box.svg" width="1000" height="1000" alt="Placeholder picture: KRANK Box interface" loading="lazy">
+      <img class="journal__shot" src="photos/playbox.svg" width="1000" height="1000" alt="Placeholder picture: Play Box Drums interface" loading="lazy">
+      <img class="journal__shot" src="photos/crate-digger.svg" width="1000" height="1000" alt="Placeholder picture: Crate Digger interface" loading="lazy">
     </div>
     <ol class="journal__list" data-8b-items=":scope > .story" data-8b-fixed="4">
-      <li class="story"><p class="m-text-6 story__meta"><span>Step 1</span> · Acoustic treatment</p><h3 class="m-text-7">Measure</h3><p class="m-text story__text">Frequency sweeps of the room from the listening position, to see what the room is really doing.</p></li>
-      <li class="story"><p class="m-text-6 story__meta"><span>Step 2</span> · Acoustic treatment</p><h3 class="m-text-7">Map</h3><p class="m-text story__text">Find the first reflection points, room modes and nodes, and the dead spots and nulls.</p></li>
-      <li class="story"><p class="m-text-6 story__meta"><span>Step 3</span> · Acoustic treatment</p><h3 class="m-text-7">Design and build</h3><p class="m-text story__text">Panels, bass traps and skyline diffusers with the depths calculated for your room, built and placed where they count.</p></li>
-      <li class="story"><p class="m-text-6 story__meta"><span>Step 4</span> · Acoustic treatment</p><h3 class="m-text-7">Calibrate</h3><p class="m-text story__text">Measure again, set speaker and listening positions, and calibrate the room so you can trust what you hear.</p><a class="m-link" href="#contact"><span class="m-link__label">Ask about your room</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Vocal suite for artists</span> · coming soon</p><h3 class="m-text-7">Vox Candy</h3><p class="m-text story__text">An all-in-one vocal chain for independent artists recording themselves: a few simple knobs to sound as good as possible, with tuning built in. When it&#x27;s time to mix, the engineer opens the Advanced tab and fine-tunes everything.</p><button class="m-btn-2 jk-notify" type="button" data-kind="product" data-product="Vox Candy"><span class="m-btn__label">Notify me</span></button></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Drum instrument</span> · coming soon</p><h3 class="m-text-7">KRANK Box</h3><p class="m-text story__text">A drum VST packed with favourite drums, sorted into categories, with special processing knobs for each sound.</p><button class="m-btn-2 jk-notify" type="button" data-kind="product" data-product="KRANK Box"><span class="m-btn__label">Notify me</span></button></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Drum instrument · 15 kits</span> · coming soon</p><h3 class="m-text-7">Play Box Drums</h3><p class="m-text story__text">A full drum instrument in the spirit of the big drum libraries, built on Washington DC culture: 15 kits and a lot of flexibility.</p><button class="m-btn-2 jk-notify" type="button" data-kind="product" data-product="Play Box Drums"><span class="m-btn__label">Notify me</span></button></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Sampling toolkit</span> · coming soon</p><h3 class="m-text-7">Crate Digger</h3><p class="m-text story__text">Drop in a sample and it tells you the BPM, key, scale and time signature, and can fix the time signature to the one you want. It also has a stem splitter, a chord analyser, a best-moment-to-sample finder and a drum stem separator.</p><button class="m-btn-2 jk-notify" type="button" data-kind="product" data-product="Crate Digger"><span class="m-btn__label">Notify me</span></button></li>
     </ol>
   </div>
 </section>
@@ -1100,13 +1075,13 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   <div class="studio__head">
     <h2 class="m-text-3" id="studio-title">Hey, I'm Jake<span class="m-dot" aria-hidden="true"></span></h2>
     <!-- EDIT: replace with Jake's own words. -->
-    <p class="m-text-5 studio__lead" data-8b-motion="ink" data-8b-split="words">I record, mix and master, make beats, build plugins and treat rooms. Mostly I just like helping people's music sound the way they hear it in their heads, whether we're in the same room or on opposite coasts.</p>
+    <p class="m-text-5 studio__lead" data-8b-motion="ink" data-8b-split="words">I record, mix and master, make beats and build plugins. Mostly I just like helping people's music sound the way they hear it in their heads, whether we're in the same room or on opposite coasts.</p>
   </div>
   <div class="studio__collage">
     <figure class="shot shot--wide"><img src="photos/studio.svg" width="1000" height="1000" alt="Placeholder picture: the studio desk" loading="lazy"></figure>
     <figure class="shot shot--tall"><img src="photos/jake.svg" width="1000" height="1000" alt="Placeholder picture: Kid Jake" loading="lazy"></figure>
     <figure class="shot shot--tall"><img src="photos/mic.svg" width="1000" height="1000" alt="Placeholder picture: a vocal mic" loading="lazy"></figure>
-    <figure class="shot shot--wide"><img src="photos/panels.svg" width="1000" height="1000" alt="Placeholder picture: acoustic panels" loading="lazy"></figure>
+    <figure class="shot shot--wide"><img src="photos/mastering.svg" width="1000" height="1000" alt="Placeholder picture: a mastering meter" loading="lazy"></figure>
     <figure class="shot shot--wide"><img src="photos/mixing.svg" width="1000" height="1000" alt="Placeholder picture: the mixer" loading="lazy"></figure>
     <div class="studio__roles">
       <h3 class="m-text-7" data-8b-motion="rise">What I do<span class="m-dot" aria-hidden="true"></span></h3>
@@ -1114,8 +1089,8 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
         <li class="role"><span class="m-text-7">Recording</span><span class="m-text-6 role__place">Remote and LA</span></li>
         <li class="role"><span class="m-text-7">Mixing and mastering</span><span class="m-text-6 role__place">Flat price</span></li>
         <li class="role"><span class="m-text-7">Beats</span><span class="m-text-6 role__place">Leases and exclusives</span></li>
-        <li class="role"><span class="m-text-7">Acoustic treatment</span><span class="m-text-6 role__place">Measured and built</span></li>
         <li class="role"><span class="m-text-7">Plugins</span><span class="m-text-6 role__place">Coming soon</span></li>
+        <li class="role"><span class="m-text-7">Sample packs</span><span class="m-text-6 role__place">Coming soon</span></li>
       </ul>
       <a class="m-link" href="https://www.instagram.com/kid_jake/"><span class="m-link__label">Follow @kid_jake</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
     </div>
@@ -1130,7 +1105,6 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
     <details class="faq__item"><summary class="m-text-7">Is there lag when we record remotely?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">When I run your session with screen control, you're recording on your own computer, so there's no lag in your headphones. When I record you into my session through the call, the call quality depends on both connections.</p></details>
     <details class="faq__item"><summary class="m-text-7">What's the difference between the leases and the exclusive?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">The MP3 lease ($50) gets you a tagless MP3. The WAV lease ($100) adds the WAV and stems. Both leases are non-exclusive, so the beat can still be leased to others. The exclusive ($500) gets you the WAV and stems with unlimited rights, and the beat comes off the store.</p></details>
     <details class="faq__item"><summary class="m-text-7">How does mixing work?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Send your stems (up to 15 tracks) and a reference or two. You'll have the mix back in 2 to 3 days, with unlimited revisions. More than 15 tracks? Ask for a quote.</p></details>
-    <details class="faq__item"><summary class="m-text-7">What does acoustic treatment involve?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">It starts with measurements: frequency sweeps, first reflection points, room modes and nulls. Then the treatment is designed for your room, including diffusers calculated for it, built, placed and checked with a final calibration. Send the consultation form with your room's size and photos and I'll get back to you.</p></details>
     <details class="faq__item"><summary class="m-text-7">When are the plugins and sample packs out?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">They're in the works. Ask to be notified on the form and you'll hear first.</p></details>
     <details class="faq__item"><summary class="m-text-7">Where are in-person sessions?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">In Los Angeles. Tell me what you're working on and we'll sort out the place and time.</p></details>
   </div>
@@ -1141,7 +1115,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
   <h2 class="m-text-3 contact__title" id="contact-title" style="--len:10"><span class="contact__voice">Let's work</span><span class="m-dot" aria-hidden="true"></span></h2>
   <div class="contact__grid">
     <div class="contact__info">
-      <p class="m-text-5 contact__lead">Book a session, send a mix, license a beat or ask about your room. I'll get back to you to confirm the details and payment.</p>
+      <p class="m-text-5 contact__lead">Book a session, send a mix or license a beat. I'll get back to you to confirm the details and payment.</p>
       <a class="contact__mail" href="mailto:weisb6@gmail.com"><span>weisb6@gmail.com</span></a>
       <dl class="contact__places">
         <div><dt class="m-text-7">Call or text</dt><dd class="m-text"><a href="tel:+13014674711">301-467-4711</a></dd></div>
@@ -1150,10 +1124,10 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
     </div>
     <div class="contact__book" id="book">
       <form class="contact__form m-surface jk-form" id="jk-form" novalidate>
-<label class="m-text-6 jk-field jk-wide" data-label="What do you need?" >What do you need?<select class="m-field" id="jk-kind" name="kind"><option value="remote">Remote session ($40/hr)</option><option value="inperson">In-person session in LA ($70/hr)</option><option value="mixing">Mixing ($100)</option><option value="mastering">Mastering ($75 a song)</option><option value="mixmaster">Mixing and mastering ($175)</option><option value="beat">Beat license</option><option value="acoustic">Acoustic treatment consultation</option><option value="product">Plugin or sample pack: notify me</option></select></label>
+<label class="m-text-6 jk-field jk-wide" data-label="What do you need?" >What do you need?<select class="m-field" id="jk-kind" name="kind"><option value="remote">Remote session ($40/hr)</option><option value="inperson">In-person session in LA ($70/hr)</option><option value="mixing">Mixing ($100)</option><option value="mastering">Mastering ($75 a song)</option><option value="mixmaster">Mixing and mastering ($175)</option><option value="beat">Beat license</option><option value="product">Plugin or sample pack: notify me</option></select></label>
 <label class="m-text-6 jk-field jk-wide" data-label="How we&#x27;ll work" data-kinds="remote">How we&#x27;ll work<select class="m-field" id="jk-mode" name="mode"><option value="Record in your DAW">Record in your DAW</option><option value="No DAW? Record into mine">No DAW? Record into mine</option><option value="Mix and master with me">Mix and master with me</option></select></label>
 <label class="m-text-6 jk-field jk-wide" data-label="What for" data-kinds="inperson">What for<select class="m-field" id="jk-what" name="what"><option value="Recording">Recording</option><option value="Production">Production</option><option value="Mixing">Mixing</option><option value="Mastering">Mastering</option><option value="A bit of everything">A bit of everything</option></select></label>
-<label class="m-text-6 jk-field" data-label="Preferred date" data-kinds="remote inperson acoustic">Preferred date<input class="m-field" id="jk-date" name="date" type="date"></label>
+<label class="m-text-6 jk-field" data-label="Preferred date" data-kinds="remote inperson">Preferred date<input class="m-field" id="jk-date" name="date" type="date"></label>
 <label class="m-text-6 jk-field" data-label="Start time" data-kinds="remote inperson">Start time<input class="m-field" id="jk-time" name="time" type="time"></label>
 <label class="m-text-6 jk-field" data-label="Hours" data-kinds="remote inperson">Hours<select class="m-field" id="jk-hours" name="hours"><option value="1">1 hour</option><option value="2">2 hours</option><option value="3">3 hours</option><option value="4">4 hours</option><option value="5">5 hours</option><option value="6">6 hours</option><option value="7">7 hours</option><option value="8">8 hours</option></select></label>
 <label class="m-text-6 jk-field" data-label="Your time zone" data-kinds="remote">Your time zone<input class="m-field" id="jk-tz" name="tz" type="text" placeholder="e.g. Eastern"></label>
@@ -1163,12 +1137,6 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
 <label class="m-text-6 jk-field jk-wide" data-label="Link to your files" data-kinds="mixing mastering mixmaster">Link to your files<input class="m-field" id="jk-files" name="files" type="url" placeholder="Google Drive, Dropbox, WeTransfer…"></label>
 <label class="m-text-6 jk-field" data-label="Beat" data-kinds="beat">Beat<select class="m-field" id="jk-beat" name="beat"><option value="Beat title 01">Beat title 01 (140 BPM · F minor)</option><option value="Beat title 02">Beat title 02 (92 BPM · C minor)</option><option value="Beat title 03">Beat title 03 (128 BPM · A minor)</option><option value="Beat title 04">Beat title 04 (75 BPM · E♭ major)</option><option value="Beat title 05">Beat title 05 (150 BPM · G minor)</option><option value="Beat title 06">Beat title 06 (100 BPM · D minor)</option></select></label>
 <label class="m-text-6 jk-field" data-label="License" data-kinds="beat">License<select class="m-field" id="jk-license" name="license"><option value="mp3">MP3 lease, $50</option><option value="wav">WAV lease, $100</option><option value="exclusive">Exclusive, $500</option></select></label>
-<label class="m-text-6 jk-field" data-label="Room type" data-kinds="acoustic">Room type<select class="m-field" id="jk-room" name="room"><option value="Home studio">Home studio</option><option value="Vocal booth">Vocal booth</option><option value="Mix or mastering room">Mix or mastering room</option><option value="Commercial studio">Commercial studio</option><option value="Podcast or content room">Podcast or content room</option><option value="Other">Other</option></select></label>
-<label class="m-text-6 jk-field" data-label="City" data-kinds="acoustic">City<input class="m-field" id="jk-city" name="city" type="text" placeholder="Where the room is"></label>
-<label class="m-text-6 jk-field" data-label="Room size (L × W × H)" data-kinds="acoustic">Room size (L × W × H)<input class="m-field" id="jk-size" name="size" type="text" placeholder="e.g. 14 × 11 × 9 ft"></label>
-<label class="m-text-6 jk-field" data-label="Budget" data-kinds="acoustic">Budget<select class="m-field" id="jk-budget" name="budget"><option value="Not sure yet">Not sure yet</option><option value="Under $500">Under $500</option><option value="$500 to $1,500">$500 to $1,500</option><option value="$1,500 to $5,000">$1,500 to $5,000</option><option value="$5,000+">$5,000+</option></select></label>
-<label class="m-text-6 jk-field jk-wide" data-label="What&#x27;s in the room now, and what bothers you about it?" data-kinds="acoustic">What&#x27;s in the room now, and what bothers you about it?<textarea class="m-field" id="jk-roomnotes" name="roomnotes" rows="3" maxlength="2000"></textarea></label>
-<label class="m-text-6 jk-field jk-wide" data-label="Link to room photos" data-kinds="acoustic">Link to room photos<input class="m-field" id="jk-photos" name="photos" type="url" placeholder="Optional"></label>
 <label class="m-text-6 jk-field jk-wide" data-label="Which one?" data-kinds="product">Which one?<select class="m-field" id="jk-product" name="product"><option value="Vox Candy">Vox Candy (plugin)</option><option value="KRANK Box">KRANK Box (plugin)</option><option value="Play Box Drums">Play Box Drums (plugin)</option><option value="Crate Digger">Crate Digger (plugin)</option><option value="Sample pack 01">Sample pack 01</option><option value="Sample pack 02">Sample pack 02</option><option value="Sample pack 03">Sample pack 03</option><option value="Sample pack 04">Sample pack 04</option></select></label>
 <label class="m-text-6 jk-field" data-label="Your name" >Your name<input class="m-field" id="jk-name" name="name" type="text" autocomplete="name" maxlength="100" required></label>
 <label class="m-text-6 jk-field" data-label="Artist name" >Artist name<input class="m-field" id="jk-artist" name="artist" type="text" maxlength="100" placeholder="Optional"></label>
@@ -1194,8 +1162,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <a class="m-link-2" href="#capabilities">Services</a>
       <a class="m-link-2" href="#remote">Remote</a>
       <a class="m-link-2" href="#work">Beats</a>
-      <a class="m-link-2" href="#again">Plugins</a>
-      <a class="m-link-2" href="#journal">Acoustics</a>
+      <a class="m-link-2" href="#journal">Plugins</a>
       <a class="m-link-2" href="#studio">About</a>
     </nav>
     <div class="footer__col">
@@ -1210,7 +1177,7 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
       <a class="m-link-2" href="#contact" data-kind="inperson">In-person, LA</a>
       <a class="m-link-2" href="#contact" data-kind="mixing">Mixing</a>
       <a class="m-link-2" href="#contact" data-kind="mastering">Mastering</a>
-      <a class="m-link-2" href="#contact" data-kind="acoustic">Acoustic treatment</a>
+      <a class="m-link-2" href="#contact" data-kind="beat">Beat license</a>
     </div>
     <div class="footer__news">
       <p class="m-text-7">Ready when you are<span class="m-dot" aria-hidden="true"></span></p>
@@ -1578,7 +1545,6 @@ motionKit.scene('footer', () => {
       mastering: [money(P.mastering * (+$("#jk-songs").value || 1)), `${+$("#jk-songs").value || 1} song${(+$("#jk-songs").value || 1) > 1 ? "s" : ""} at ${money(P.mastering)}`],
       mixmaster: [money(P.mixing + P.mastering), "Mixing plus mastering for one song"],
       beat: [money(P.licenses[$("#jk-license").value]), $("#jk-license").selectedOptions[0].text.split(",")[0]],
-      acoustic: ["Quoted", "After a look at your room"],
       product: ["Coming soon", "You'll hear when it's out"],
     }[k];
     est.innerHTML = `<span>Estimate</span><b>${lines[0]}</b><small>${lines[1]}</small>`;
@@ -1612,7 +1578,6 @@ motionKit.scene('footer', () => {
     const k = kind.value;
     const need = [["jk-name", v("jk-name"), "Add your name."], ["jk-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v("jk-email")), "Check your email address."]];
     if (k === "remote" || k === "inperson") need.push(["jk-date", v("jk-date"), "Pick a date."]);
-    if (k === "acoustic") need.push(["jk-city", v("jk-city"), "Add the city the room is in."]);
     const miss = need.find(([, ok]) => !ok);
     if (miss) { status.textContent = miss[2]; $("#" + miss[0]).focus(); return; }
     const visible = $$("[data-kinds]", form).filter(f => !f.hidden);
