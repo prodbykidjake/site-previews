@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#15141b"/>
+
+<rect x="290" y="210" width="420" height="480" rx="20" fill="#3a5cff" transform="rotate(-3 500 450)"/>
+<rect x="250" y="190" width="420" height="480" rx="20" fill="#1f1d26" stroke="#ecebf3" stroke-width="4"/>
+<text x="460" y="330" font-family="Arial Black, Arial" font-size="64" text-anchor="middle" fill="#3a5cff">VOL. 1</text><path d="M290 462V478M296 432V508M302 432V508M308 439V501M314 456V484M320 415V525M326 413V527M332 434V506M338 436V504M344 455V485M350 470V470M356 449V491M362 440V500M368 467V473M374 440V500M380 463V477M386 464V476M392 469V471M398 430V510M404 436V504M410 424V516M416 434V506M422 468V472M428 448V492M434 436V504M440 462V478M446 403V537M452 445V495M458 460V480M464 418V522M470 463V477M476 420V520M482 448V492M488 447V493M494 458V482M500 457V483M506 464V476M512 469V471M518 432V508M524 458V482M530 426V514M536 457V483M542 407V533M548 409V531M554 418V522M560 417V523M566 430V510M572 421V519M578 462V478M584 441V499M590 424V516M596 460V480M602 430V510M608 438V502M614 458V482M620 460V480M626 454V486" stroke="#3a5cff" stroke-width="4" stroke-linecap="round"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="270" y="760" width="460" height="60" rx="30" fill="#000" fill-opacity=".55"/>
+<text x="500" y="786" font-size="17" letter-spacing="3" fill="#ecebf3" fill-opacity=".65">PLACEHOLDER</text>
+<text x="500" y="808" font-size="20" font-weight="700" fill="#ecebf3">Sample pack 01</text>
+</g>
+</svg>

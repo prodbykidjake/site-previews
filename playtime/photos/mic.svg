@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#15141b"/>
+
+<rect x="440" y="230" width="120" height="250" rx="60" fill="#22202b" stroke="#ecebf3" stroke-width="5"/>
+<path d="M455 270H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 292H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 314H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 336H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 358H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 380H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 402H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 424H545" stroke="#5d5a67" stroke-width="4"/><path d="M455 446H545" stroke="#5d5a67" stroke-width="4"/>
+<path d="M400 420a100 100 0 0 0 200 0" fill="none" stroke="#ecebf3" stroke-width="6"/><path d="M500 520V640M430 640H570" stroke="#ecebf3" stroke-width="6" stroke-linecap="round"/>
+<circle cx="300" cy="350" r="85" fill="none" stroke="#ff6a3d" stroke-width="5" stroke-dasharray="6 9"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="270" y="760" width="460" height="60" rx="30" fill="#000" fill-opacity=".55"/>
+<text x="500" y="786" font-size="17" letter-spacing="3" fill="#ecebf3" fill-opacity=".65">PLACEHOLDER</text>
+<text x="500" y="808" font-size="20" font-weight="700" fill="#ecebf3">Vocal mic</text>
+</g>
+</svg>

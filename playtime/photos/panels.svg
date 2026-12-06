@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#15141b"/>
+
+<rect x="120" y="200" width="760" height="460" fill="#1f1d26"/>
+<rect x="170" y="260" width="130" height="300" rx="8" fill="#5d5a67" fill-opacity=".9"/><rect x="345" y="260" width="130" height="300" rx="8" fill="#3a5cff" fill-opacity=".9"/><rect x="520" y="260" width="130" height="300" rx="8" fill="#5d5a67" fill-opacity=".9"/><rect x="695" y="260" width="130" height="300" rx="8" fill="#3a5cff" fill-opacity=".9"/>
+<path d="M120 660 L200 600 H800 L880 660" fill="#2a2833"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="270" y="760" width="460" height="60" rx="30" fill="#000" fill-opacity=".55"/>
+<text x="500" y="786" font-size="17" letter-spacing="3" fill="#ecebf3" fill-opacity=".65">PLACEHOLDER</text>
+<text x="500" y="808" font-size="20" font-weight="700" fill="#ecebf3">Acoustic panels</text>
+</g>
+</svg>

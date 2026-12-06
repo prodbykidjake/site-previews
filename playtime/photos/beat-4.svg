@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#15141b"/>
+
+<defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4fa3"/><stop offset="1" stop-color="#ff6a3d"/></linearGradient></defs>
+<circle cx="500" cy="430" r="250" fill="url(#g4)"/><circle cx="500" cy="430" r="60" fill="#15141b"/><circle cx="500" cy="430" r="14" fill="#ecebf3"/>
+<circle cx="500" cy="430" r="90" fill="none" stroke="#15141b" stroke-opacity=".25" stroke-width="3"/><circle cx="500" cy="430" r="124" fill="none" stroke="#15141b" stroke-opacity=".25" stroke-width="3"/><circle cx="500" cy="430" r="158" fill="none" stroke="#15141b" stroke-opacity=".25" stroke-width="3"/><circle cx="500" cy="430" r="192" fill="none" stroke="#15141b" stroke-opacity=".25" stroke-width="3"/><circle cx="500" cy="430" r="226" fill="none" stroke="#15141b" stroke-opacity=".25" stroke-width="3"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="270" y="760" width="460" height="60" rx="30" fill="#000" fill-opacity=".55"/>
+<text x="500" y="786" font-size="17" letter-spacing="3" fill="#ecebf3" fill-opacity=".65">PLACEHOLDER</text>
+<text x="500" y="808" font-size="20" font-weight="700" fill="#ecebf3">Beat 04 cover</text>
+</g>
+</svg>

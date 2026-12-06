@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<rect width="1000" height="1000" fill="#15141b"/>
+
+<rect x="170" y="230" width="660" height="430" rx="22" fill="#1f1d26" stroke="#ecebf3" stroke-width="4"/>
+<path d="M220 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="200" y="330" width="40" height="26" rx="6" fill="#3a5cff"/><path d="M290 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="270" y="383" width="40" height="26" rx="6" fill="#ff6a3d"/><path d="M360 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="340" y="436" width="40" height="26" rx="6" fill="#c8ff3e"/><path d="M430 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="410" y="489" width="40" height="26" rx="6" fill="#ff4fa3"/><path d="M500 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="480" y="542" width="40" height="26" rx="6" fill="#4fd1ff"/><path d="M570 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="550" y="375" width="40" height="26" rx="6" fill="#3a5cff"/><path d="M640 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="620" y="428" width="40" height="26" rx="6" fill="#ff6a3d"/><path d="M710 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="690" y="481" width="40" height="26" rx="6" fill="#c8ff3e"/><path d="M780 290V610" stroke="#5d5a67" stroke-width="6" stroke-linecap="round"/><rect x="760" y="534" width="40" height="26" rx="6" fill="#ff4fa3"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<rect x="270" y="760" width="460" height="60" rx="30" fill="#000" fill-opacity=".55"/>
+<text x="500" y="786" font-size="17" letter-spacing="3" fill="#ecebf3" fill-opacity=".65">PLACEHOLDER</text>
+<text x="500" y="808" font-size="20" font-weight="700" fill="#ecebf3">Mixing</text>
+</g>
+</svg>
