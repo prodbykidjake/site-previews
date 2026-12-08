@@ -1,0 +1,57 @@
+/* Wedding Nanny LA: finishing touches for Squarespace.
+   Paste all of this into Squarespace's Custom CSS box.
+   Colours and fonts are set in Site Styles first; this only adds the details. */
+
+/* Her colours, from the mock-up */
+:root {
+  --wn-beige: #F3EDE0;
+  --wn-soft-white: #FBF8F1;
+  --wn-sage: #8FA58B;
+  --wn-sage-deep: #5E7459;
+  --wn-ink: #3F4A3C;
+  --wn-muted: #6B7566;
+  --wn-line: #CFD6C5;
+}
+
+/* A thin sage line between page sections, like the mock-up */
+section.page-section + section.page-section {
+  border-top: 1px solid var(--wn-line);
+}
+
+/* Headings: Cormorant Garamond, regular weight, dark ink */
+.sqs-html-content h1,
+.sqs-html-content h2,
+.sqs-html-content h3 {
+  color: var(--wn-ink);
+  font-weight: 400;
+}
+
+/* Body text and lists: the softer grey-green from the mock-up */
+.sqs-html-content p,
+.sqs-html-content li {
+  color: var(--wn-muted);
+}
+
+/* Prices: type the price on its own line and set it to "Heading 4" */
+.sqs-html-content h4 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--wn-sage-deep);
+  margin: 0.2em 0 0.4em;
+}
+
+/* Sage bullet points in the package lists */
+.sqs-html-content li::marker {
+  color: var(--wn-sage);
+}
+
+/* Pill-shaped buttons in her deep sage (backup in case Site Styles doesn't match) */
+.sqs-button-element--primary {
+  border-radius: 999px !important;
+  background-color: var(--wn-sage-deep) !important;
+  color: var(--wn-beige) !important;
+}
