@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Nanny LA | Childcare for weddings and events</title>
+<meta name="description" content="Wedding Nanny LA: childcare at weddings and events across Los Angeles, the San Fernando Valley, Calabasas, Malibu and Santa Clarita. A dedicated kids&#x27; space, so parents can enjoy the day.">
+<meta property="og:title" content="Wedding Nanny LA">
+<meta property="og:description" content="Wedding Nanny LA: childcare at weddings and events across Los Angeles, the San Fernando Valley, Calabasas, Malibu and Santa Clarita. A dedicated kids&#x27; space, so parents can enjoy the day.">
+<meta name="theme-color" content="#FBF9F5">
+<link rel="icon" type="image/png" href="../brand/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sage: #9CAF88; --beige: #F2EBE0; --olive: #4A5240; --white: #FBF9F5;
+  --sage-soft: #E4EADC; --sage-deep: #6E8160; --line: rgba(74, 82, 64, .22);
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --pad: clamp(18px, 4vw, 56px); --radius: 22px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; overflow-x: clip; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--white); color: var(--olive); font: 400 17px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; line-height: 1.08; margin: 0; letter-spacing: -.005em; }
+h2 { font-size: clamp(40px, 5.4vw, 64px); }
+h3 { font-size: clamp(28px, 2.6vw, 34px); }
+h4 { font-size: 24px; }
+p { margin: 0; }
+em { font-style: italic; color: var(--sage-deep); }
+.w6-skip { position: absolute; left: -9999px; }
+.w6-skip:focus { left: 16px; top: 16px; z-index: 100; padding: 10px 16px; background: var(--olive); color: var(--white); }
+.w6-wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--pad); }
+.w6-narrow { max-width: 860px; }
+.w6-sec { padding: clamp(72px, 10vw, 128px) 0; }
+.w6-eyebrow { display: flex; align-items: center; gap: 8px; font: 500 13px/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--sage-deep); }
+.w6-fern { width: 20px; height: 20px; }
+.w6-lead { font-size: clamp(18px, 1.5vw, 21px); font-weight: 300; max-width: 34em; }
+.w6-muted { color: rgba(74, 82, 64, .75); }
+.w6-note { padding: 12px 16px; border-left: 3px solid var(--sage); background: var(--sage-soft); font-size: 15px; }
+.w6-head { display: grid; gap: 14px; max-width: 760px; margin-bottom: clamp(32px, 5vw, 56px); }
+.w6-head--center { margin-inline: auto; text-align: center; justify-items: center; }
+
+/* buttons and links */
+.w6-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 28px; border: 1.5px solid var(--olive); border-radius: 999px; background: var(--olive); color: var(--white); font: 500 15px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; cursor: pointer; transition: background .25s, color .25s; }
+.w6-btn:hover { background: var(--sage-deep); border-color: var(--sage-deep); }
+.w6-btn--line { background: transparent; color: var(--olive); }
+.w6-btn--line:hover { background: var(--olive); color: var(--white); border-color: var(--olive); }
+.w6-btn--sm { min-height: 42px; padding: 0 20px; font-size: 13px; }
+.w6-link { border: 0; background: none; padding: 4px 0; color: var(--olive); font: 500 15px/1.3 var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.w6-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+:focus-visible { outline: 2px solid var(--sage-deep); outline-offset: 3px; }
+
+/* header */
+.w6-header { position: sticky; top: 0; z-index: 30; background: rgba(251, 249, 245, .94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.w6-header__in { display: flex; align-items: center; gap: 24px; max-width: 1280px; margin: 0 auto; padding: 10px var(--pad); }
+.w6-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-right: auto; }
+.w6-logo img { width: 58px; height: 58px; object-fit: contain; }
+.w6-logo span { font: 500 22px/1 var(--serif); letter-spacing: .02em; }
+.w6-nav { display: flex; gap: 26px; }
+.w6-nav a { font: 400 14px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; padding: 8px 0; border-bottom: 1px solid transparent; }
+.w6-nav a:hover { border-color: var(--olive); }
+.w6-menu { display: none; position: relative; }
+.w6-menu summary { list-style: none; display: grid; gap: 6px; place-content: center; width: 46px; height: 46px; border: 1.5px solid var(--olive); border-radius: 50%; cursor: pointer; }
+.w6-menu summary::-webkit-details-marker { display: none; }
+.w6-menu summary span { display: block; width: 18px; height: 1.5px; background: var(--olive); }
+.w6-menu__panel { position: absolute; right: 0; top: 56px; display: grid; min-width: 220px; padding: 10px; border-radius: 16px; background: var(--white); box-shadow: 0 18px 40px rgba(74, 82, 64, .18); }
+.w6-menu__panel a { padding: 12px 14px; text-decoration: none; font-size: 16px; border-radius: 10px; }
+.w6-menu__panel a:hover { background: var(--sage-soft); }
+
+/* marquee */
+.w6-marquee { overflow: hidden; background: var(--beige); border-bottom: 1px solid var(--line); }
+.w6-marquee__track { display: flex; gap: 28px; width: max-content; padding: 16px 0; font: 500 clamp(18px, 1.8vw, 22px)/1 var(--serif); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; animation: w6-marquee 45s linear infinite; }
+.w6-marquee__track span[aria-hidden] { color: var(--sage-deep); }
+@keyframes w6-marquee { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .w6-marquee__track { animation: none; } }
+
+/* hero */
+.w6-hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vw, 110px) var(--pad); }
+.w6-hero__text { display: grid; gap: 22px; justify-items: start; }
+.w6-hero h1 { font-size: clamp(48px, 6.6vw, 88px); line-height: 1.02; }
+.w6-hero__pic { margin: 0; aspect-ratio: 1; }
+.w6-shape-clover { clip-path: url(#w6-clover); }
+.w6-shape-scallop { clip-path: url(#w6-scallop); }
+.w6-hero__pic img, .w6-about__pic img { width: 100%; height: 100%; object-fit: cover; }
+
+/* about */
+.w6-about { background: var(--beige); }
+.w6-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.w6-split--top { align-items: start; }
+.w6-split > div { display: grid; gap: 18px; align-content: start; }
+.w6-about__pic { margin: 0; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; }
+
+/* accordions */
+.w6-acc { border-bottom: 1px solid var(--line); }
+.w6-acc:first-of-type { border-top: 1px solid var(--line); }
+.w6-acc summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; cursor: pointer; list-style: none; font: 500 15px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.w6-acc summary::-webkit-details-marker { display: none; }
+.w6-acc summary::after { content: "+"; flex: none; font: 300 26px/1 var(--sans); }
+.w6-acc[open] > summary::after { content: "–"; }
+.w6-acc__body { display: grid; gap: 14px; padding: 0 0 24px; }
+.w6-acc--box { margin-top: 16px; padding: 0 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.w6-acc--box:first-of-type { border-top: 1px solid var(--line); }
+.w6-ticks { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.w6-ticks li { position: relative; padding-left: 24px; }
+.w6-ticks li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 9px; height: 9px; border-radius: 50%; background: var(--sage); }
+.w6-steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+
+/* packages */
+.w6-packages { background: var(--white); }
+.w6-pkgs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.w6-pkg { display: grid; gap: 14px; align-content: start; grid-template-rows: auto auto auto auto 1fr auto; padding: clamp(24px, 2.6vw, 34px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.w6-pkg.is-featured { background: var(--sage-soft); border-color: var(--sage); }
+.w6-pkg__price { font: 500 clamp(44px, 4vw, 56px)/1 var(--serif); }
+.w6-pkg .w6-btn { justify-self: start; }
+.w6-more { margin: 0; padding: 0; list-style: none; }
+.w6-more li { display: flex; justify-content: space-between; gap: 16px 28px; padding: 18px 0; border-top: 1px solid var(--line); }
+.w6-more li:first-child { border-top: 0; }
+.w6-more li > div:first-child { display: grid; gap: 4px; }
+.w6-more .w6-muted { font-size: 14px; letter-spacing: .04em; }
+.w6-row-end { display: grid; justify-items: end; align-content: start; gap: 4px; flex: none; }
+.w6-more__price { font: 500 30px/1 var(--serif); white-space: nowrap; }
+.w6-addons { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+.w6-addons li { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.w6-addons li span:last-child { font-weight: 500; white-space: nowrap; }
+.w6-terms { margin-top: 24px; font-size: 14px; color: rgba(74, 82, 64, .8); max-width: 60em; }
+
+/* calculator (shared markup) */
+.wn-calc-sec { padding: clamp(72px, 10vw, 128px) var(--pad); background: var(--olive); color: var(--white); }
+.wn-calc-sec > .wn-head, .wn-calc-sec > .wn-calc { max-width: calc(1200px - 2 * var(--pad)); margin-inline: auto; }
+.wn-calc-sec .wn-head { display: grid; gap: 14px; margin-bottom: 40px; }
+.wn-calc-sec .wn-head > * { max-width: 760px; }
+.wn-calc-sec .w6-eyebrow { color: var(--sage); }
+.wn-calc { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.wn-calc__in { display: grid; gap: 20px; }
+.wn-calc__out { display: grid; gap: 16px; padding: clamp(22px, 3vw, 36px); border-radius: var(--radius); background: var(--white); color: var(--olive); }
+.wn-calc__out > * { margin: 0; }
+.wn-label { font-size: 13px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--sage-deep); }
+.wn-calc__big { font: 500 clamp(64px, 7vw, 96px)/.9 var(--serif); }
+.wn-calc__unit { font-size: .38em; }
+.wn-calc__rows { margin: 0; border-top: 1px solid var(--line); }
+.wn-calc__rows > div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.wn-calc__rows dt small { display: block; font-size: 13px; opacity: .75; }
+.wn-calc__rows dd { margin: 0; font-weight: 500; white-space: nowrap; }
+.wn-calc__rows .is-total dt, .wn-calc__rows .is-total dd { font: 500 28px/1.2 var(--serif); }
+.wn-calc__note:empty, .wn-calc__min:empty { display: none; }
+.wn-calc__min { font-size: 14px; color: var(--sage); }
+.wn-calc__fine { font-size: 13px; opacity: .75; }
+.wn-calc__table { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.wn-calc__table li { display: grid; gap: 2px; padding: 10px 4px; border: 1px solid var(--line); border-radius: 12px; text-align: center; font-size: 13px; line-height: 1.3; }
+.wn-calc__table li b { font: 500 17px/1.2 var(--serif); }
+.wn-calc__table li.is-on { background: var(--sage); border-color: var(--sage); }
+.wn-calc__out .w6-btn { justify-self: start; }
+.wn-calc-sec .m-field__label { color: var(--beige); }
+.wn-calc-sec .w6-input { background: var(--white); }
+
+/* gallery */
+.w6-gallery { background: var(--beige); }
+.w6-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.w6-tile { position: relative; margin: 0; aspect-ratio: 1; overflow: hidden; border-radius: 18px; }
+.w6-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.w6-tile:hover img { transform: scale(1.04); }
+.w6-tile figcaption { position: absolute; left: 10px; bottom: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(251, 249, 245, .9); font-size: 13px; }
+@media (prefers-reduced-motion: reduce) { .w6-tile img { transition: none; } }
+
+/* faq and parents */
+.w6-faq h2, .w6-parents h2 { margin-bottom: 18px; }
+.w6-parents { background: var(--sage-soft); }
+.w6-parents .w6-wrap { display: grid; gap: 14px; }
+.w6-parents .w6-acc--box { margin-top: 10px; }
+
+/* forms (shared markup) */
+.w6-card { padding: clamp(22px, 3vw, 40px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+.w6-contact { background: var(--beige); }
+.w6-contact__dl { margin: 8px 0 0; display: grid; gap: 14px; }
+.w6-contact__dl dt { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--sage-deep); }
+.w6-contact__dl dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+.wn-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
+.wn-wide, .wide-row { grid-column: 1 / -1; }
+.m-field { display: grid; gap: 6px; min-width: 0; }
+.m-field__label { font-size: 13px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+.w6-input { width: 100%; min-height: 48px; padding: 10px 14px; border: 1px solid rgba(74, 82, 64, .35); border-radius: 12px; background: var(--white); color: var(--olive); font: 400 16px/1.4 var(--sans); }
+textarea.w6-input { min-height: 96px; resize: vertical; }
+.w6-input:focus { outline: 2px solid var(--sage); outline-offset: 1px; border-color: var(--sage-deep); }
+.wn-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; line-height: 1.4; }
+.wn-check input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--sage-deep); }
+.wn-services { border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; min-width: 0; }
+.wn-services legend { margin-bottom: 10px; padding: 0; }
+.wn-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.wn-send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.wn-status { margin: 0; font-weight: 500; }
+.wn-status:empty { display: none; }
+.wn-kicker { margin: 0; justify-self: start; padding: 6px 12px; border-radius: 999px; background: var(--sage-soft); font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+.wn-kids { display: grid; gap: 12px; }
+.wn-kid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 14px 18px; padding: 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+.wn-kid__head { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
+.wn-kid__n { margin: 0; font: 500 24px/1 var(--serif); }
+.wn-kid [data-for="allergies"], .wn-kid [data-for="care"] { grid-column: 1 / -1; }
+.wn-link { border: 0; background: none; padding: 4px 0; color: inherit; font: 500 15px/1.3 var(--sans); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.wn-done { display: grid; gap: 14px; justify-items: start; padding: 4px 0; }
+.wn-done:focus { outline: none; }
+.wn-done h3 { font-size: 40px; }
+.wn-row { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.wn-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--olive); color: var(--white); font-weight: 500; text-decoration: none; }
+.wn-summary { margin: 0; display: grid; gap: 4px 16px; grid-template-columns: max-content minmax(0, 1fr); width: 100%; }
+.wn-summary > div { display: contents; }
+.wn-summary dt { font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; padding-top: .3em; }
+.wn-summary dd { margin: 0; }
+.wn-summary ul { margin: 0; padding-left: 1.1em; }
+
+/* footer */
+.w6-footer { background: var(--olive); color: var(--white); padding: clamp(56px, 8vw, 88px) 0 28px; }
+.w6-footer__in { display: grid; grid-template-columns: 1fr auto 1fr; gap: 32px; align-items: center; }
+.w6-footer h2 { font: 500 14px/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; margin-bottom: 12px; }
+.w6-footer p { margin: 4px 0; }
+.w6-footer a { text-decoration: none; overflow-wrap: anywhere; }
+.w6-footer a:hover { text-decoration: underline; }
+.w6-footer nav { justify-self: end; text-align: right; }
+.w6-footer__logo img { width: clamp(130px, 14vw, 180px); height: auto; }
+.w6-footer__base { margin-top: 40px; text-align: center; font-size: 13px; opacity: .75; }
+
+/* responsive */
+@media (max-width: 1080px) { .w6-nav { display: none; } .w6-menu { display: block; } }
+@media (max-width: 899px) {
+  .w6-hero, .w6-split, .wn-calc { grid-template-columns: minmax(0, 1fr); }
+  .w6-hero__pic { max-width: 440px; width: 100%; justify-self: center; }
+  .w6-about__pic { max-width: 380px; width: 100%; }
+  .w6-pkgs { grid-template-columns: minmax(0, 1fr); }
+  .w6-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .w6-footer__in { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+  .w6-footer nav { justify-self: center; text-align: center; }
+  .w6-footer__logo { order: -1; }
+}
+@media (max-width: 599px) {
+  .w6-header__cta { display: none; }
+  .w6-logo span { font-size: 19px; }
+  .w6-logo img { width: 48px; height: 48px; }
+  .wn-form, .wn-services, .wn-kid, .w6-addons { grid-template-columns: minmax(0, 1fr); }
+  .w6-more li { flex-direction: column; }
+  .w6-row-end { justify-items: start; }
+  .wn-calc__table { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <clipPath id="w6-clover" clipPathUnits="objectBoundingBox"><circle cx=".29" cy=".29" r=".29"/><circle cx=".71" cy=".29" r=".29"/><circle cx=".29" cy=".71" r=".29"/><circle cx=".71" cy=".71" r=".29"/><rect x=".2" y=".2" width=".6" height=".6"/></clipPath>
+  <clipPath id="w6-scallop" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".2" r=".42"/><circle cx=".5" cy=".5" r=".42"/><circle cx=".5" cy=".8" r=".42"/></clipPath>
+</defs></svg>
+<a class="w6-skip" href="#main">Skip to content</a>
+<header class="w6-header">
+  <div class="w6-header__in">
+    <a class="w6-logo" href="#top" aria-label="Wedding Nanny LA, back to the top"><img src="../brand/logo-sage.png" width="600" height="611" alt=""><span>Wedding Nanny LA</span></a>
+    <nav class="w6-nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a href="#parents">Parents</a>
+    </nav>
+    <a class="w6-btn w6-btn--sm w6-header__cta" href="#contact">Check your date</a>
+    <details class="w6-menu">
+      <summary aria-label="Menu"><span></span><span></span></summary>
+      <nav class="w6-menu__panel" aria-label="Menu">
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#faq">FAQ</a>
+        <a href="#parents">Parents</a>
+        <a href="#contact">Check your date</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<div class="w6-marquee" aria-label="Childcare for weddings and events in Los Angeles and Southern California"><div class="w6-marquee__track" aria-hidden="true"><span>Childcare for weddings and events</span><span aria-hidden='true'>✦</span><span>Los Angeles and Southern California</span><span aria-hidden='true'>✦</span><span>A kids' space at your venue</span><span aria-hidden='true'>✦</span><span>Supervised arts and crafts</span><span aria-hidden='true'>✦</span><span>Guest check-in for parents</span><span aria-hidden='true'>✦</span><span>Childcare for weddings and events</span><span aria-hidden='true'>✦</span><span>Los Angeles and Southern California</span><span aria-hidden='true'>✦</span><span>A kids' space at your venue</span><span aria-hidden='true'>✦</span><span>Supervised arts and crafts</span><span aria-hidden='true'>✦</span><span>Guest check-in for parents</span><span aria-hidden='true'>✦</span></div></div>
+
+<main id="main">
+<section class="w6-hero" id="top">
+  <div class="w6-hero__text">
+    <p class="w6-eyebrow">Wedding Nanny LA</p>
+    <h1>Thoughtful childcare for <em>your celebration</em></h1>
+    <p class="w6-lead">A dedicated kids' space and a caring team at your wedding or event, so parents can relax and enjoy every moment.</p>
+    <div class="w6-actions"><a class="w6-btn" href="#contact">Check your date</a><a class="w6-btn w6-btn--line" href="#packages">See packages</a></div>
+  </div>
+  <figure class="w6-hero__pic w6-shape-clover"><img src="../photos-sage/play-tent.svg" width="1000" height="1000" alt="Placeholder illustration: a play tent and reading nook" fetchpriority="high"></figure>
+</section>
+
+<section class="w6-sec w6-about" id="about" aria-labelledby="about-title">
+  <div class="w6-wrap w6-split">
+    <figure class="w6-about__pic"><img src="../photos-sage/caregiver.svg" width="1000" height="1000" alt="Placeholder illustration: our team" loading="lazy"></figure>
+    <div>
+      <h2 id="about-title">About</h2>
+      <details class="w6-acc" open><summary>Our story</summary><div class="w6-acc__body">
+        <!-- EDIT: her own story. -->
+        <p>Wedding Nanny LA gives the littlest guests a celebration of their own, so the grown-ups can be fully present for the day.</p>
+        <p class="w6-note">Her story goes here: why she started Wedding Nanny LA, her experience caring for children and what being a mom has taught her.</p>
+      </div></details>
+      <details class="w6-acc"><summary>Our approach</summary><div class="w6-acc__body"><p>Wedding Nanny LA prioritizes attentive, personalized care by keeping thoughtfully planned group sizes, based on the children&#x27;s ages, their developmental needs and what the event requires.</p><p>For smaller events, one caregiver may look after a limited group of children. Larger groups, and events with younger children, may need more caregivers, so every child is properly supervised and comfortable.</p></div></details>
+      <details class="w6-acc"><summary>Safety</summary><div class="w6-acc__body"><p>Wedding Nanny LA is committed to a safe, organized and attentive childcare experience at weddings and special events. At launch, these are our priorities.</p><ul class="w6-ticks"><li><strong>CPR and First Aid:</strong> Setting CPR and First Aid certification requirements for every caregiver.</li><li><strong>Background checks:</strong> Running appropriate background checks on all caregivers.</li><li><strong>Business and liability insurance:</strong> Getting appropriate business and liability insurance before accepting bookings.</li><li><strong>Age-appropriate ratios:</strong> Setting caregiver-to-child ratios based on the children&#x27;s ages, needs and applicable requirements.</li><li><strong>Information before every event:</strong> Collecting emergency contacts, allergy details and care instructions from parents before each event.</li></ul><p class="w6-note">We won&#x27;t advertise specific certifications, completed background checks, insurance coverage or guaranteed caregiver-to-child ratios until they&#x27;re formally established and verified.</p></div></details>
+      <details class="w6-acc"><summary>How booking works</summary><div class="w6-acc__body"><ol class="w6-steps"><li><strong>Send an inquiry.</strong> Tell us your event date, the location, roughly how many children, their ages and the services you&#x27;d like.</li><li><strong>We confirm availability.</strong> We review your inquiry and confirm that we&#x27;re available for your date.</li><li><strong>Get a custom proposal.</strong> You receive a proposal and a pricing breakdown built around your event&#x27;s needs.</li><li><strong>Agreement and invoice.</strong> Once you approve the proposal, we send a service agreement and an invoice.</li><li><strong>Pay the 30% deposit.</strong> A 30% deposit secures your date. Your booking is confirmed once the agreement is signed and the deposit is received.</li><li><strong>Balance 7 days before.</strong> The remaining balance is due 7 days before the event. On the day, we arrive early and set up.</li></ol></div></details>
+      <details class="w6-acc"><summary>Where we work</summary><div class="w6-acc__body"><p>Los Angeles, the San Fernando Valley, Calabasas, Malibu, Santa Clarita, Ventura County and Orange County, plus other areas on request.</p><p>Travel fees may apply outside our standard Los Angeles service area. Destination weddings and out-of-area events are considered case by case, depending on the location, staffing, travel and event details.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="w6-sec w6-packages" id="packages" aria-labelledby="packages-title">
+  <div class="w6-wrap">
+    <div class="w6-head">
+      <p class="w6-eyebrow"><svg class="w6-fern" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V5M12 9c-2-1-4-1-6 0M12 9c2-1 4-1 6 0M12 13c-2.5-1.2-5-1-7 .5M12 13c2.5-1.2 5-1 7 .5M12 17c-2-1-4-.8-5.5.5M12 17c2-1 4-.8 5.5.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg> Packages</p>
+      <h2 id="packages-title">Care for every kind of celebration</h2>
+      <p>Priced per caregiver, per hour ($50), not per child. Weddings have a 4-hour minimum and private events 3 hours. Every event gets a custom proposal.</p>
+    </div>
+    <div class="w6-pkgs">
+      <article class="w6-pkg">
+        <p class="w6-eyebrow">Flower girls and ring bearers</p>
+        <h3>Little Wedding Party</h3>
+        <p class="w6-pkg__price">$200</p>
+        <p>Care for the littlest members of the wedding party while everyone gets ready, through photos and the ceremony.</p>
+        <ul class="w6-ticks"><li>1 caregiver, 4 hours</li><li>Getting-ready care and an aisle practice walk</li><li>Quiet activities during photos</li><li>2 caregivers ($400) for 5 or more kids</li></ul>
+        <a class="w6-btn w6-btn--line" href="#contact" data-package="Little Wedding Party" data-type="wedding" data-kids="4" data-hours="4">Ask about this package</a>
+      </article>
+      <article class="w6-pkg is-featured">
+        <p class="w6-eyebrow">Dinner, speeches and dancing</p>
+        <h3>The Reception</h3>
+        <p class="w6-pkg__price">$550</p>
+        <p>A kids&#x27; corner at your venue so parents can stay for the speeches, the first dance and the last song.</p>
+        <ul class="w6-ticks"><li>2 caregivers, 4 hours</li><li>Activity area set up and packed down</li><li>Crafts, games and a movie corner</li><li>Kids&#x27; dinner at their own table</li></ul>
+        <a class="w6-btn" href="#contact" data-package="The Reception" data-type="wedding" data-kids="8" data-hours="4">Ask about this package</a>
+      </article>
+      <article class="w6-pkg">
+        <p class="w6-eyebrow">The whole day</p>
+        <h3>Ceremony to Send-off</h3>
+        <p class="w6-pkg__price">$1,050</p>
+        <p>Everything in The Reception, from the first vow to the last song, with a calm pajama wind-down.</p>
+        <ul class="w6-ticks"><li>3 caregivers, 6 hours</li><li>Activity area set up and packed down</li><li>Supervised crafts and structured play</li><li>Pajama and movie wind-down</li></ul>
+        <a class="w6-btn w6-btn--line" href="#contact" data-package="Ceremony to Send-off" data-type="wedding" data-kids="12" data-hours="6">Ask about this package</a>
+      </article>
+    </div>
+    <details class="w6-acc w6-acc--box"><summary>More packages: weekends, parties and corporate events</summary><div class="w6-acc__body">
+      <ul class="w6-more">
+        <li><div><h4>The Grand Celebration</h4><p class="w6-muted">Big weddings, about 20 kids</p><p>5 caregivers, 8 hours, activity area and a themed station</p></div><div class="w6-row-end"><p class="w6-more__price">$2,225</p><a class="w6-link" href="#contact" data-package="The Grand Celebration" data-type="wedding" data-kids="20" data-hours="8">Ask</a></div></li>
+        <li><div><h4>The Wedding Weekend</h4><p class="w6-muted">Rehearsal dinner, wedding day and brunch</p><p>Ceremony to Send-off plus 2 caregivers for 3 hours and 1 caregiver for 3 hours, with a bundle discount</p></div><div class="w6-row-end"><p class="w6-more__price">$1,350</p><a class="w6-link" href="#contact" data-package="The Wedding Weekend" data-type="wedding" data-kids="12" data-hours="6">Ask</a></div></li>
+        <li><div><h4>Welcome Party or Rehearsal Dinner</h4><p class="w6-muted">The night before</p><p>2 caregivers, 3 hours</p></div><div class="w6-row-end"><p class="w6-more__price">$300</p><a class="w6-link" href="#contact" data-package="Welcome Party or Rehearsal Dinner" data-type="private" data-kids="8" data-hours="3">Ask</a></div></li>
+        <li><div><h4>Morning-After Brunch</h4><p class="w6-muted">The morning after</p><p>1 caregiver, 3 hours</p></div><div class="w6-row-end"><p class="w6-more__price">$150</p><a class="w6-link" href="#contact" data-package="Morning-After Brunch" data-type="private" data-kids="4" data-hours="3">Ask</a></div></li>
+        <li><div><h4>Party Pack</h4><p class="w6-muted">Birthdays, anniversaries, family parties</p><p>2 caregivers, 3 hours. Activity area optional (+$150)</p></div><div class="w6-row-end"><p class="w6-more__price">$300</p><a class="w6-link" href="#contact" data-package="Party Pack" data-type="private" data-kids="8" data-hours="3">Ask</a></div></li>
+        <li><div><h4>Shower Sitter</h4><p class="w6-muted">Baby and bridal showers</p><p>1 caregiver, 3 hours for the guests&#x27; older kids</p></div><div class="w6-row-end"><p class="w6-more__price">$150</p><a class="w6-link" href="#contact" data-package="Shower Sitter" data-type="private" data-kids="4" data-hours="3">Ask</a></div></li>
+        <li><div><h4>Holiday Gathering</h4><p class="w6-muted">Family holiday events</p><p>2 caregivers, 4 hours</p></div><div class="w6-row-end"><p class="w6-more__price">$400</p><a class="w6-link" href="#contact" data-package="Holiday Gathering" data-type="private" data-kids="8" data-hours="4">Ask</a></div></li>
+        <li><div><h4>Corporate Kids&#x27; Corner</h4><p class="w6-muted">Galas, fundraisers, holiday parties</p><p>3 caregivers, 4 hours, activity area</p></div><div class="w6-row-end"><p class="w6-more__price">$750</p><a class="w6-link" href="#contact" data-package="Corporate Kids&#x27; Corner" data-type="corporate" data-kids="12" data-hours="4">Ask</a></div></li>
+        <li><div><h4>Family Day</h4><p class="w6-muted">Company picnics and team days</p><p>4 caregivers, 5 hours, activity area</p></div><div class="w6-row-end"><p class="w6-more__price">$1,150</p><a class="w6-link" href="#contact" data-package="Family Day" data-type="corporate" data-kids="16" data-hours="5">Ask</a></div></li>
+        <li><div><h4>Destination weddings</h4><p class="w6-muted">Out-of-area events</p><p>Caregiver hours plus travel and lodging for the team</p></div><div class="w6-row-end"><p class="w6-more__price">Quoted</p><a class="w6-link" href="#contact" data-package="Destination weddings" data-type="wedding" data-kids="8" data-hours="6">Ask</a></div></li>
+      </ul>
+    </div></details>
+    <details class="w6-acc w6-acc--box"><summary>Add-ons and themed kids' spaces</summary><div class="w6-acc__body">
+      <ul class="w6-addons">
+<li><span>Activity area setup and supplies</span><span>$150</span></li>
+<li><span>Themed craft station</span><span>$75</span></li>
+<li><span>Kids&#x27; welcome bags</span><span>$10 a child</span></li>
+<li><span>Take-home craft favors</span><span>$5 a child</span></li>
+<li><span>Pajama and movie wind-down</span><span>$50</span></li>
+<li><span>Bubble or glow-stick send-off</span><span>$40</span></li>
+<li><span>Kids&#x27; meal coordination with your caterer</span><span>Free</span></li>
+<li><span>Extra caregiver or extra hours</span><span>$50 an hour</span></li>
+      </ul>
+      <p class="w6-muted">Themes: Little Hollywood, Malibu Beach Day, Enchanted Garden, Mini Wedding, Glow Dance Party.</p>
+    </div></details>
+    <p class="w6-terms">Additional hours are billed at the hourly rate per caregiver. A 30% non-refundable retainer secures your date, subject to the final contract; the balance is due 7 days before the event. Travel fees may apply outside the standard Los Angeles service area. Prices are a starting point while Wedding Nanny LA sets its final rates.</p>
+  </div>
+</section>
+
+<!-- calc: price estimate from a planning ratio of kids to caregivers (estimate only) -->
+<section id="calc" class="wn-sec wn-calc-sec" data-8b-section="calc" aria-labelledby="calc-title">
+  <div class="wn-head">
+    <p class="w6-eyebrow">Pricing</p>
+    <h2 id="calc-title">Price it yourself</h2>
+    <p class="w6-p">Pricing is per caregiver, per hour, not per child. For a rough estimate, enter your numbers: this plans about one caregiver for every 4 kids. Your proposal sets the final staffing, based on the children's ages and needs.</p>
+  </div>
+  <div class="wn-calc" id="wn-calc">
+    <div class="wn-calc__in">
+      <label class="m-field"><span class="m-field__label">Event type</span><select class="w6-input" id="calc-type"><option value="wedding">Wedding</option><option value="private">Private event</option><option value="corporate">Corporate or special event</option></select></label>
+      <label class="m-field"><span class="m-field__label">Number of kids</span><input class="w6-input" id="calc-kids" type="number" min="1" max="80" value="16" inputmode="numeric"></label>
+      <label class="m-field"><span class="m-field__label">Hours of care</span><input class="w6-input" id="calc-hours" type="number" min="1" max="14" value="4" inputmode="numeric"></label>
+      <label class="wn-check"><input type="checkbox" id="calc-setup" checked><span>Activity area setup ($150)</span></label>
+      <label class="wn-check"><input type="checkbox" id="calc-travel"><span>Outside the standard Los Angeles service area</span></label>
+      <p class="wn-calc__min" id="calc-min"></p>
+    </div>
+    <div class="wn-calc__out" aria-live="polite">
+      <p class="wn-label">Your team</p>
+      <p class="wn-calc__big"><span id="calc-caregivers">4</span> <span class="wn-calc__unit" id="calc-caregivers-word">caregivers</span></p>
+      <p class="wn-calc__math" id="calc-math"></p>
+      <dl class="wn-calc__rows">
+        <div><dt>Staffing <small id="calc-staff-math"></small></dt><dd id="calc-staff"></dd></div>
+        <div><dt>Activity area</dt><dd id="calc-setup-amt"></dd></div>
+        <div class="is-total"><dt>Estimated total</dt><dd id="calc-total"></dd></div>
+        <div><dt>Retainer to reserve (<span id="calc-deposit-pct"></span>, non-refundable)</dt><dd id="calc-deposit"></dd></div>
+        <div><dt>Balance, due <span id="calc-balance-days"></span> days before</dt><dd id="calc-balance"></dd></div>
+      </dl>
+      <p class="wn-calc__note" id="calc-travel-note"></p>
+      <ul class="wn-calc__table" id="calc-table" aria-label="Caregivers by number of kids"></ul>
+      <button class="w6-btn" type="button" id="calc-to-form">Ask for a proposal with these numbers</button>
+      <p class="wn-calc__fine">Proposed starting rate: $50 per caregiver, per hour. The activity setup price is a placeholder, and the 1-to-4 figure is only a planning estimate, not a guaranteed ratio. Your custom proposal sets the final price.</p>
+    </div>
+  </div>
+</section>
+
+<section class="w6-sec w6-gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="w6-wrap">
+    <div class="w6-head w6-head--center">
+      <h2 id="gallery-title">Gallery</h2>
+      <p>Photos from our events are coming soon.</p>
+    </div>
+    <div class="w6-grid">
+      <figure class="w6-tile"><img src="../photos-sage/reception.svg" width="1000" height="1000" alt="Placeholder illustration: The reception" loading="lazy"><figcaption>The reception</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/craft-table.svg" width="1000" height="1000" alt="Placeholder illustration: The craft table" loading="lazy"><figcaption>The craft table</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/play-tent.svg" width="1000" height="1000" alt="Placeholder illustration: Play tent and reading nook" loading="lazy"><figcaption>Play tent and reading nook</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/blocks.svg" width="1000" height="1000" alt="Placeholder illustration: Building and games" loading="lazy"><figcaption>Building and games</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/activity-area.svg" width="1000" height="1000" alt="Placeholder illustration: The kids&#x27; space" loading="lazy"><figcaption>The kids&#x27; space</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/movie-corner.svg" width="1000" height="1000" alt="Placeholder illustration: The movie corner" loading="lazy"><figcaption>The movie corner</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/balloons.svg" width="1000" height="1000" alt="Placeholder illustration: Celebrations" loading="lazy"><figcaption>Celebrations</figcaption></figure>
+      <figure class="w6-tile"><img src="../photos-sage/art-supplies.svg" width="1000" height="1000" alt="Placeholder illustration: Arts and crafts" loading="lazy"><figcaption>Arts and crafts</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="w6-sec w6-faq" id="faq" aria-labelledby="faq-title">
+  <div class="w6-wrap w6-narrow">
+    <h2 id="faq-title">Questions</h2>
+      <details class="w6-acc"><summary>How is the price worked out?</summary><div class="w6-acc__body"><p>We charge per caregiver, per hour, not per child. Our proposed starting rate is $50 per caregiver, per hour. The number of caregivers depends on how many children are coming, their ages and the level of staffing your event needs. The calculator on this page gives a rough estimate.</p></div></details>
+      <details class="w6-acc"><summary>Is there a minimum booking?</summary><div class="w6-acc__body"><p>Yes. Weddings have a 4-hour minimum and private events have a 3-hour minimum. Additional hours are billed at the hourly rate per caregiver.</p></div></details>
+      <details class="w6-acc"><summary>Does sending an inquiry reserve my date?</summary><div class="w6-acc__body"><p>No. We review your inquiry, confirm availability and send a custom proposal. Your booking is confirmed once the agreement is signed and the deposit is received.</p></div></details>
+      <details class="w6-acc"><summary>How do the deposit and balance work?</summary><div class="w6-acc__body"><p>A 30% non-refundable booking retainer secures your date, subject to the final contract and its cancellation terms. The remaining balance is due 7 days before the event.</p></div></details>
+      <details class="w6-acc"><summary>Where do you work?</summary><div class="w6-acc__body"><p>Los Angeles, the San Fernando Valley, Calabasas, Malibu, Santa Clarita, Ventura County and Orange County, plus other surrounding areas on request. Travel fees may apply outside our standard Los Angeles service area. Destination weddings and out-of-area events are considered case by case, depending on the location, staffing, travel and event details.</p></div></details>
+      <details class="w6-acc"><summary>What if the party runs late?</summary><div class="w6-acc__body"><p>No problem. Additional hours are billed at the hourly rate per caregiver, so the kids are covered until the parents are ready.</p></div></details>
+      <details class="w6-acc"><summary>How do parents check their kids in?</summary><div class="w6-acc__body"><p>Before the event, each parent fills in a short registration form for each child: full name and age, parent contact details, an emergency contact, allergies and dietary restrictions, medical or care instructions, and who's authorized to pick them up.</p></div></details>
+      <details class="w6-acc"><summary>What will the kids do?</summary><div class="w6-acc__body"><p>Supervised arts and crafts, structured play, games and a quiet corner, set up in a dedicated space at your venue and planned around the event schedule.</p></div></details>
+  </div>
+</section>
+
+<section class="w6-sec w6-parents" id="parents" aria-labelledby="parents-title">
+  <div class="w6-wrap w6-narrow">
+    <p class="w6-eyebrow">For parents</p>
+    <h2 id="parents-title">Guest check-in</h2>
+    <p>A short registration for each child before the event: name and age, your contact details, an emergency contact, allergies, care instructions and who can pick them up. It helps the team prepare.</p>
+    <details class="w6-acc w6-acc--box" id="checkin"><summary>Open the check-in form</summary><div class="w6-acc__body">
+      <form class="wn-form" id="ci-form" novalidate>
+          <p class="wn-kicker wide-row wn-wide">Preview: this form doesn't send or save anything yet. The live version will be secure.</p>
+          <label class="m-field"><span class="m-field__label">Couple or event name</span><input class="w6-input" id="ci-event" name="event" type="text" placeholder="e.g. Maria and Daniel" required></label>
+          <label class="m-field"><span class="m-field__label">Event date</span><input class="w6-input" id="ci-eventdate" name="eventdate" type="date" required></label>
+          <label class="m-field"><span class="m-field__label">Parent or guardian</span><input class="w6-input" id="ci-parent" name="parent" type="text" autocomplete="name" required></label>
+          <label class="m-field"><span class="m-field__label">Parent's phone</span><input class="w6-input" id="ci-parentphone" name="parentphone" type="tel" autocomplete="tel" required></label>
+          <label class="m-field wn-wide"><span class="m-field__label">Parent's email</span><input class="w6-input" id="ci-parentemail" name="parentemail" type="email" autocomplete="email"></label>
+          <div class="wn-kids wn-wide" id="ci-kids">
+            <div class="wn-kid">
+              <div class="wn-kid__head"><p class="wn-kid__n">Child 1</p><button class="wn-kid__remove wn-link" type="button" hidden>Remove</button></div>
+              <label class="m-field" data-for="kidname"><span class="m-field__label">Child's full name</span><input class="w6-input" data-name="kidname" type="text" required></label>
+              <label class="m-field" data-for="age"><span class="m-field__label">Age</span><input class="w6-input" data-name="age" type="number" min="0" max="17" required></label>
+              <label class="m-field" data-for="allergies"><span class="m-field__label">Allergies and dietary restrictions</span><input class="w6-input" data-name="allergies" type="text" placeholder="None, or list them"></label>
+              <label class="m-field" data-for="care"><span class="m-field__label">Medical or care instructions</span><textarea class="w6-input" data-name="care" rows="2" placeholder="Medication, naps, comfort items, anything that helps"></textarea></label>
+            </div>
+          </div>
+          <div class="wn-wide wn-addrow"><button class="w6-link" type="button" id="ci-add">+ Add another child</button></div>
+          <label class="m-field"><span class="m-field__label">Emergency contact name</span><input class="w6-input" id="ci-emname" name="emname" type="text" required></label>
+          <label class="m-field"><span class="m-field__label">Emergency contact phone</span><input class="w6-input" id="ci-emphone" name="emphone" type="tel" required></label>
+          <label class="m-field"><span class="m-field__label">Authorized pick-up person</span><input class="w6-input" id="ci-pickup" name="pickup" type="text" required></label>
+          <label class="m-field"><span class="m-field__label">Their relationship to the child</span><input class="w6-input" id="ci-pickuprel" name="pickuprel" type="text" placeholder="e.g. Grandmother"></label>
+          <label class="m-field wn-wide"><span class="m-field__label">Pick-up person's phone</span><input class="w6-input" id="ci-pickupphone" name="pickupphone" type="tel"></label>
+          <label class="m-field wn-wide"><span class="m-field__label">Anything else we should know</span><textarea class="w6-input" id="ci-extra" name="extra" rows="3" maxlength="2000"></textarea></label>
+          <label class="wn-check wn-wide"><input type="checkbox" id="ci-consent" required><span>I'm the child's parent or guardian and the details above are correct.</span></label>
+          <div class="wn-send wn-wide"><button class="w6-btn" type="submit">Check in my kids</button></div>
+        </form>
+        <div class="wn-done" id="ci-done" hidden tabindex="-1"></div>
+    </div></details>
+  </div>
+</section>
+
+<section class="w6-sec w6-contact" id="contact" aria-labelledby="contact-title">
+  <div class="w6-wrap w6-split w6-split--top">
+    <div>
+      <p class="w6-eyebrow">Inquire</p>
+      <h2 id="contact-title">Check your date</h2>
+      <p>Tell us about your event and we'll confirm availability and reply with a custom proposal. Sending an inquiry doesn&#x27;t reserve the date. Your booking is confirmed once the agreement is signed and the deposit is received.</p>
+      <dl class="w6-contact__dl">
+        <div><dt>Call or text</dt><dd><a href="tel:+18182820492">818-282-0492</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:jazz1234gomez@yahoo.com">jazz1234gomez@yahoo.com</a></dd></div>
+        <div><dt>Where</dt><dd>Los Angeles and Southern California</dd></div>
+      </dl>
+    </div>
+    <div class="w6-card">
+      <form class="wn-form" id="inq-form" novalidate>
+          <label class="m-field"><span class="m-field__label">Your name</span><input class="w6-input" id="inq-name" name="name" type="text" autocomplete="name" required></label>
+          <label class="m-field"><span class="m-field__label">Email</span><input class="w6-input" id="inq-email" name="email" type="email" autocomplete="email" required></label>
+          <label class="m-field"><span class="m-field__label">Phone</span><input class="w6-input" id="inq-phone" name="phone" type="tel" autocomplete="tel" required></label>
+          <label class="m-field"><span class="m-field__label">Event type</span><select class="w6-input" id="inq-type" name="type"><option value="wedding">Wedding</option><option value="private">Private event</option><option value="corporate">Corporate or special event</option></select></label>
+          <label class="m-field"><span class="m-field__label">Event date</span><input class="w6-input" id="inq-date" name="date" type="date" required></label>
+          <label class="m-field"><span class="m-field__label">Venue or city</span><input class="w6-input" id="inq-venue" name="venue" type="text" placeholder="e.g. Calabasas" required></label>
+          <label class="m-field"><span class="m-field__label">Start time</span><input class="w6-input" id="inq-start" name="start" type="time"></label>
+          <label class="m-field"><span class="m-field__label">Hours of care</span><input class="w6-input" id="inq-hours" name="hours" type="number" min="3" max="14" value="4"></label>
+          <label class="m-field"><span class="m-field__label">Number of kids</span><input class="w6-input" id="inq-kids" name="kids" type="number" min="1" max="80" value="8" required></label>
+          <label class="m-field"><span class="m-field__label">Their ages</span><input class="w6-input" id="inq-ages" name="ages" type="text" placeholder="e.g. 2, 4, 4, 7, 9"></label>
+          <label class="m-field wn-wide"><span class="m-field__label">Package</span><select class="w6-input" id="inq-package" name="package"><option value="unsure">Not sure yet</option><option value="Little Wedding Party">Little Wedding Party</option><option value="The Reception">The Reception</option><option value="Ceremony to Send-off">Ceremony to Send-off</option><option value="The Grand Celebration">The Grand Celebration</option><option value="The Wedding Weekend">The Wedding Weekend</option><option value="Welcome Party or Rehearsal Dinner">Welcome Party or Rehearsal Dinner</option><option value="Morning-After Brunch">Morning-After Brunch</option><option value="Party Pack">Party Pack</option><option value="Shower Sitter">Shower Sitter</option><option value="Holiday Gathering">Holiday Gathering</option><option value="Corporate Kids' Corner">Corporate Kids' Corner</option><option value="Family Day">Family Day</option><option value="Destination weddings">Destination weddings</option></select></label>
+          <fieldset class="wn-services wn-wide"><legend class="m-field__label">Services you'd like</legend><label class="wn-check"><input type="checkbox" name="services" value="Wedding childcare and reception babysitting"><span>Wedding childcare and reception babysitting</span></label><label class="wn-check"><input type="checkbox" name="services" value="Activity areas set up on site"><span>Activity areas set up on site</span></label><label class="wn-check"><input type="checkbox" name="services" value="Arts and crafts supervised"><span>Arts and crafts supervised</span></label><label class="wn-check"><input type="checkbox" name="services" value="Structured play and entertainment"><span>Structured play and entertainment</span></label><label class="wn-check"><input type="checkbox" name="services" value="Private events childcare"><span>Private events childcare</span></label><label class="wn-check"><input type="checkbox" name="services" value="Corporate events and special occasions"><span>Corporate events and special occasions</span></label></fieldset>
+          <label class="m-field wn-wide"><span class="m-field__label">Anything else we should know</span><textarea class="w6-input" id="inq-notes" name="notes" rows="3" maxlength="2000"></textarea></label>
+          <label class="wn-hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <div class="wn-send wn-wide"><button class="w6-btn" type="submit">Send inquiry</button><p class="wn-status" id="inq-status" role="status" aria-live="polite"></p></div>
+        </form>
+        <div class="wn-done" id="inq-done" hidden tabindex="-1"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="w6-footer">
+  <div class="w6-wrap w6-footer__in">
+    <div>
+      <h2>Get in touch</h2>
+      <p><a href="tel:+18182820492">818-282-0492</a></p>
+      <p><a href="mailto:jazz1234gomez@yahoo.com">jazz1234gomez@yahoo.com</a></p>
+      <p>Los Angeles, CA</p>
+    </div>
+    <a class="w6-footer__logo" href="#top" aria-label="Wedding Nanny LA, back to the top"><img src="../brand/logo-cream.png" width="600" height="611" alt="" loading="lazy"></a>
+    <nav aria-label="Footer">
+      <h2>Explore</h2>
+      <p><a href="#about">About</a></p>
+      <p><a href="#packages">Packages</a></p>
+      <p><a href="#gallery">Gallery</a></p>
+      <p><a href="#faq">FAQ</a></p>
+      <p><a href="#parents">Parents</a></p>
+    </nav>
+  </div>
+  <p class="w6-footer__base">© <span data-year>2026</span> Wedding Nanny LA</p>
+</footer>
+<script data-8b-part="section-script:wedding-nanny">
+/* ===================== SETTINGS (all prices are placeholders) ===================== */
+const WN = {
+  rate: 50,            // per caregiver, per hour
+  ratio: 4,           // planning estimate only, not a guaranteed ratio
+  setup: 150,          // activity-area setup and supplies
+  deposit: 0.3,       // non-refundable booking retainer
+  balanceDays: 7,   // balance due this many days before the event
+  minHours: { wedding: 4, private: 3, corporate: 3 },
+  labels: { wedding: "Wedding", private: "Private event", corporate: "Corporate or special event" },
+  phone: "+18182820492",
+  email: "jazz1234gomez@yahoo.com",
+};
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const money = n => "$" + Math.round(n).toLocaleString("en-US");
+  document.querySelectorAll("[data-year]").forEach(el => (el.textContent = new Date().getFullYear()));
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const go = el => el && el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+
+  /* ---------- Calculator: caregivers from the kid-to-caregiver ratio ---------- */
+  const calc = $("#wn-calc");
+  const quote = { type: "wedding", kids: 16, hours: 4, setup: true };
+  if (calc) {
+    const kids = $("#calc-kids"), hours = $("#calc-hours"), type = $("#calc-type"), setup = $("#calc-setup"), travel = $("#calc-travel");
+    const set = (id, v) => { const el = $("#" + id); if (el) el.textContent = v; };
+    const table = $("#calc-table");
+    const update = () => {
+      const k = Math.max(1, Math.min(80, parseInt(kids.value, 10) || 1));
+      const t = type.value, min = WN.minHours[t];
+      const asked = Math.max(1, Math.min(14, parseFloat(hours.value) || min));
+      const h = Math.max(asked, min);
+      const c = Math.ceil(k / WN.ratio);
+      const staff = c * h * WN.rate, extra = setup.checked ? WN.setup : 0, total = staff + extra;
+      Object.assign(quote, { type: t, kids: k, hours: h, setup: setup.checked });
+      set("calc-caregivers", c);
+      set("calc-caregivers-word", c === 1 ? "caregiver" : "caregivers");
+      set("calc-math", `${k} kid${k === 1 ? "" : "s"} ÷ about ${WN.ratio} kids per caregiver ≈ ${c} caregiver${c === 1 ? "" : "s"}`);
+      set("calc-staff", money(staff));
+      set("calc-staff-math", `${c} × ${h} hrs × ${money(WN.rate)}`);
+      set("calc-setup-amt", extra ? money(extra) : "$0");
+      set("calc-total", money(total));
+      set("calc-deposit", money(total * WN.deposit));
+      set("calc-deposit-pct", Math.round(WN.deposit * 100) + "%");
+      set("calc-balance", money(total - total * WN.deposit));
+      set("calc-balance-days", WN.balanceDays);
+      set("calc-min", h > asked ? `${WN.labels[t]}s have a ${min}-hour minimum, so this shows ${min} hours.` : `${WN.labels[t]}s have a ${min}-hour minimum.`);
+      set("calc-travel-note", travel && travel.checked ? "Plus a travel fee for locations outside the standard Los Angeles service area, quoted in your proposal." : "");
+      if (table) table.innerHTML = [1, 2, 3, 4, 5].map(n => {
+        const lo = (n - 1) * WN.ratio + 1, hi = n * WN.ratio, on = c === n;
+        return `<li class="${on ? "is-on" : ""}"><span>${lo}–${hi} kids</span><b>${n} caregiver${n > 1 ? "s" : ""}</b><span>${money(n * h * WN.rate)}</span></li>`;
+      }).join("");
+    };
+    [kids, hours, type, setup, travel].forEach(el => el && el.addEventListener("input", update));
+    type.addEventListener("change", () => { if ((parseFloat(hours.value) || 0) < WN.minHours[type.value]) hours.value = WN.minHours[type.value]; update(); });
+    update();
+    const toForm = $("#calc-to-form");
+    if (toForm) toForm.addEventListener("click", () => fillInquiry({ type: quote.type, kids: quote.kids, hours: quote.hours, note: `From the calculator: ${quote.kids} kids, ${quote.hours} hours, activity area ${quote.setup ? "yes" : "no"}.` }));
+  }
+
+  /* ---------- Inquiry form ---------- */
+  const inq = $("#inq-form"), inqDone = $("#inq-done");
+  const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  if (inq) $("#inq-date").min = today;
+  function fillInquiry({ type, kids, hours, pkg, note }) {
+    if (!inq) return;
+    inq.hidden = false; inqDone.hidden = true;
+    if (type) $("#inq-type").value = type;
+    if (kids) $("#inq-kids").value = kids;
+    if (hours) $("#inq-hours").value = hours;
+    if (pkg) $("#inq-package").value = pkg;
+    if (note && !$("#inq-notes").value) $("#inq-notes").value = note;
+    go($("#contact"));
+    setTimeout(() => $("#inq-name").focus({ preventScroll: true }), 600);
+  }
+  document.addEventListener("click", ev => {
+    const t = ev.target.closest("[data-package]");
+    if (!t) return;
+    ev.preventDefault();
+    fillInquiry({ type: t.dataset.type, kids: t.dataset.kids, hours: t.dataset.hours, pkg: t.dataset.package });
+  });
+  if (inq) inq.addEventListener("submit", ev => {
+    ev.preventDefault();
+    const status = $("#inq-status");
+    status.textContent = "";
+    if (inq.website && inq.website.value) return;
+    const d = Object.fromEntries(new FormData(inq));
+    const services = new FormData(inq).getAll("services");
+    const need = [["inq-name", d.name, "Add your name."], ["inq-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email || ""), "Check your email address."],
+      ["inq-phone", (d.phone || "").replace(/\D/g, "").length >= 10, "Add a phone number with the area code."], ["inq-date", d.date, "Pick the event date."],
+      ["inq-venue", d.venue, "Add the venue or city."], ["inq-kids", parseInt(d.kids, 10) > 0, "Add roughly how many kids."]];
+    const miss = need.find(([, ok]) => !ok);
+    if (miss) { status.textContent = miss[2]; $("#" + miss[0]).focus(); return; }
+    const when = new Date(d.date + "T12:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", year: "numeric" });
+    const msg = `Childcare inquiry from ${d.name}: ${WN.labels[d.type] || d.type} on ${when} at ${d.venue}, ${d.start ? "from " + d.start + ", " : ""}${d.hours} hours, ${d.kids} kids${d.ages ? " (ages " + d.ages + ")" : ""}.` +
+      `${d.package && d.package !== "unsure" ? " Package: " + d.package + "." : ""}${services.length ? " Services: " + services.join(", ") + "." : ""}${d.notes ? " Notes: " + d.notes : ""} Reach me at ${d.phone} / ${d.email}`;
+    inq.hidden = true;
+    inqDone.hidden = false;
+    inqDone.innerHTML = `<p class="wn-kicker">One more step</p><h3>Send your inquiry</h3>
+      <p>Your inquiry is written up. Send it by text or email and we'll confirm availability and reply with a custom proposal.</p>
+      <p>Sending an inquiry doesn't reserve the date. Your booking is confirmed once the agreement is signed and the deposit is received.</p>
+      <p class="wn-row"><a class="wn-btn" href="sms:${WN.phone}?&body=${encodeURIComponent(msg)}">Send by text</a><a class="wn-link" href="mailto:${WN.email}?subject=${encodeURIComponent("Childcare inquiry: " + when)}&body=${encodeURIComponent(msg)}">Send by email</a></p>
+      <button class="wn-link" type="button" data-again="inq">Edit the inquiry</button>`;
+    inqDone.focus();
+  });
+
+  /* ---------- Guest check-in form (mockup: nothing is sent or stored) ---------- */
+  const ci = $("#ci-form"), ciDone = $("#ci-done"), kidsBox = $("#ci-kids");
+  if (ci) {
+    const blank = kidsBox.firstElementChild.cloneNode(true);
+    const renumber = () => $$(".wn-kid", kidsBox).forEach((kid, i) => {
+      $(".wn-kid__n", kid).textContent = `Child ${i + 1}`;
+      $$("[data-name]", kid).forEach(f => { f.id = `ci-${f.dataset.name}-${i}`; f.name = `${f.dataset.name}-${i}`; });
+      $$("label[data-for]", kid).forEach(l => l.htmlFor = `ci-${l.dataset.for}-${i}`);
+      const rm = $(".wn-kid__remove", kid); if (rm) rm.hidden = i === 0;
+    });
+    renumber();
+    $("#ci-add").addEventListener("click", () => {
+      if ($$(".wn-kid", kidsBox).length >= 6) return;
+      const kid = blank.cloneNode(true);
+      $$("input, textarea", kid).forEach(f => (f.value = ""));
+      kidsBox.append(kid);
+      renumber();
+      $("input", kid).focus();
+    });
+    kidsBox.addEventListener("click", ev => { const b = ev.target.closest(".wn-kid__remove"); if (b) { b.closest(".wn-kid").remove(); renumber(); } });
+    ci.addEventListener("submit", ev => {
+      ev.preventDefault();
+      if (!ci.reportValidity()) return;
+      const v = id => esc(($("#" + id) || {}).value || "");
+      const kids = $$(".wn-kid", kidsBox).map((kid, i) => `<li><b>${v("ci-kidname-" + i)}</b>, age ${v("ci-age-" + i)}${v("ci-allergies-" + i) ? `<br>Allergies and diet: ${v("ci-allergies-" + i)}` : ""}${v("ci-care-" + i) ? `<br>Medical or care instructions: ${v("ci-care-" + i)}` : ""}</li>`).join("");
+      ci.hidden = true;
+      ciDone.hidden = false;
+      ciDone.innerHTML = `<p class="wn-kicker">Preview only</p><h3>You're checked in</h3>
+        <p>This is how the check-in will look. In this preview nothing is sent or saved.</p>
+        <dl class="wn-summary"><div><dt>Event</dt><dd>${v("ci-event")} · ${v("ci-eventdate")}</dd></div><div><dt>Parent</dt><dd>${v("ci-parent")} · ${v("ci-parentphone")}${v("ci-parentemail") ? " · " + v("ci-parentemail") : ""}</dd></div>
+        <div><dt>Children</dt><dd><ul>${kids}</ul></dd></div><div><dt>Emergency contact</dt><dd>${v("ci-emname")} · ${v("ci-emphone")}</dd></div>
+        <div><dt>Authorized pick-up</dt><dd>${v("ci-pickup")}${v("ci-pickuprel") ? " (" + v("ci-pickuprel") + ")" : ""}${v("ci-pickupphone") ? " · " + v("ci-pickupphone") : ""}</dd></div>${v("ci-extra") ? `<div><dt>Anything else</dt><dd>${v("ci-extra")}</dd></div>` : ""}</dl>
+        <button class="wn-link" type="button" data-again="ci">Edit the check-in</button>`;
+      ciDone.focus();
+    });
+  }
+  document.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-again]");
+    if (!b) return;
+    const [form, done] = b.dataset.again === "ci" ? [ci, ciDone] : [inq, inqDone];
+    form.hidden = false; done.hidden = true; $("input", form).focus();
+  });
+})();
+</script>
+
+</body>
+</html>
