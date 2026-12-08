@@ -11,7 +11,7 @@ Website previews for Wedding Nanny LA: childcare at weddings and events in Los A
 | Version 5 | 8B language school template (playful shapes), in the logo's cream and sage | `v5/index.html` |
 | Version 6 | Hand-built, simple single page in her colours (sage, beige, olive, soft white) with Cormorant and Jost, and the expanded package menu | `v6/index.html` |
 | Version 7 | Her own homepage mock-up, built as is, with her real logo and email | `v7/index.html` |
-| Version 8 | Her homepage mock-up file, published exactly as she sent it (unchanged), with her Markdown copy alongside | `v8/index.html` |
+| Version 8 | Her homepage mock-up file as she sent it, locked to its light colours (`data-theme="light"` on the html tag) so phones in dark mode show the same look; her Markdown copy alongside | `v8/index.html` |
 
 Versions 3 to 5 use her logo (`brand/`) and sage-toned placeholder pictures (`photos-sage/`). Their colours are set at the top of each page's `section:wedding-nanny` style block (`--color-1` and so on).
 
